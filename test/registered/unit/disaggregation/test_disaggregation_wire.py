@@ -4939,6 +4939,7 @@ class TestEagleDsaSeedTransfer(CustomTestCase):
                     bootstrap_host="127.0.0.1",
                     bootstrap_room=9,
                     output_ids=[],
+                    grammar=None,
                     require_reasoning=False,
                     return_logprob=False,
                     return_sampling_mask=True,
